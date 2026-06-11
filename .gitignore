@@ -1,0 +1,7 @@
+# 内部参考资料（含报价/规格，勿公开）
+pro_quote.txt
+nano_ref.txt
+
+# 系统文件
+.DS_Store
+Thumbs.db
