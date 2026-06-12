@@ -1241,6 +1241,23 @@
   /* 数据飞轮小格 */
   .fly{display:flex;flex-direction:column;gap:.3cqh}
 
+  /* 载体药丸标签（线上/线下载体）*/
+  .pill{display:inline-flex;align-items:center;gap:.45em;border:1px solid var(--border-strong);padding:.5em .8em;font-family:var(--sans),var(--sans-zh);font-size:max(13px,.86cqw);font-weight:500;color:var(--text-primary);line-height:1;white-space:nowrap}
+  .pill i,.pill .lucide{width:1.1em;height:1.1em;stroke-width:1.6}
+  .pill.accent{border-color:var(--accent);color:var(--accent)}
+  .slide.dark .pill{border-color:rgba(255,255,255,.4);color:#fff}
+
+  /* 封底联系方式行 */
+  .ct-list{display:flex;flex-direction:column;gap:0}
+  .ct-row{display:grid;grid-template-columns:auto 1fr;gap:1.4cqw;align-items:center;padding:1.7cqh 0;border-top:1px solid var(--border-subtle)}
+  .ct-row:last-child{border-bottom:1px solid var(--border-subtle)}
+  .ct-ico{width:max(42px,2.8cqw);height:max(42px,2.8cqw);display:flex;align-items:center;justify-content:center;background:rgba(0,47,167,.07);color:var(--accent);flex-shrink:0}
+  .ct-ico i,.ct-ico .lucide{width:46%;height:46%;stroke-width:1.6}
+  .ct-row .lbl{font-family:var(--mono);font-size:max(12px,.74cqw);letter-spacing:.16em;text-transform:uppercase;color:var(--text-helper)}
+  .ct-row .val{font-family:var(--sans),var(--sans-zh);font-weight:600;font-size:max(16px,1.05cqw);color:var(--text-primary);margin-top:.3cqh;letter-spacing:-.01em}
+  .ct-row.accent .ct-ico{background:var(--accent);color:var(--accent-on)}
+  .ct-row.accent .val{color:var(--accent)}
+
   /* 紧凑能力卡（8 格网格用）*/
   .cap-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(2,1fr);gap:1.4cqh 1.2cqw;flex:1;min-height:0;margin-top:2.4cqh}
   .cap-card{background:#f5f5f4;padding:1.7cqh 1.1cqw;display:flex;flex-direction:column;gap:.6cqh;min-height:0;position:relative}
@@ -1321,7 +1338,7 @@
 
     <div class="chrome-min" style="position:relative;z-index:2">
       <div class="l">幻影未来 · 公司介绍</div>
-      <div class="r">AI Agent · 2026 · 01 / 27</div>
+      <div class="r">AI Agent · 2026 · 01 / 31</div>
     </div>
     <div style="position:relative;z-index:2;flex:1;padding:0;display:grid;grid-template-rows:auto 1fr auto;gap:2.6cqh;max-width:60%">
       <div data-anim="line" class="t-meta" style="color:rgba(255,255,255,.82);letter-spacing:.24em">数身智能 · AI 智能交互解决方案</div>
@@ -1342,7 +1359,7 @@
   <div class="canvas-card">
     <span class="dot-mat lg" aria-hidden="true" style="position:absolute;right:0;top:0;width:34cqw;height:46cqh;color:var(--paper)"></span>
     <span class="ring-mat lg" aria-hidden="true" style="position:absolute;left:4cqw;bottom:6cqh;width:14cqw;height:14cqw;color:var(--accent-bright)"></span>
-    <div class="chrome-min"><div class="l">第一章 · 企业介绍</div><div class="r">02 / 27</div></div>
+    <div class="chrome-min"><div class="l">第一章 · 企业介绍</div><div class="r">02 / 31</div></div>
     <div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:2cqh">
       <div data-anim="line" class="num-mega" style="color:var(--accent-bright);font-weight:200">01</div>
       <h2 data-anim style="font-family:var(--sans),var(--sans-zh);font-weight:200;font-size:min(7.4cqw,13cqh);line-height:1;letter-spacing:-.03em;color:#fff">企业介绍</h2>
@@ -1354,7 +1371,7 @@
 <!-- ============ 03 · 公司定位 ============ -->
 <section class="slide" data-animate="statement" data-layout="S03">
   <div class="canvas-card">
-    <div class="chrome-min"><div class="l">公司定位</div><div class="r">03 / 27</div></div>
+    <div class="chrome-min"><div class="l">公司定位</div><div class="r">03 / 31</div></div>
     <div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:3cqh">
       <div data-anim="line" class="t-cat accent">全栈 AI · Agent + 数字员工</div>
       <h2 data-anim style="font-family:var(--sans),var(--sans-zh);font-weight:200;font-size:min(5cqw,9cqh);line-height:1.12;letter-spacing:-.025em;max-width:24ch">专注于 <span class="underline-accent">AI Agent + 数字员工</span> 的深度融合，打造覆盖感知、决策与表现的<span style="color:var(--accent)">全链路 AI 解决方案</span>。</h2>
@@ -1370,7 +1387,7 @@
 <!-- ============ 04 · 行业痛点 vs 我们 ============ -->
 <section class="slide" data-animate="reveal" data-layout="S08">
   <div class="canvas-card">
-    <div class="chrome-min"><div class="l">痛点 → 解决方案 · 部署模式对比</div><div class="r">04 / 27</div></div>
+    <div class="chrome-min"><div class="l">痛点 → 解决方案 · 部署模式对比</div><div class="r">04 / 31</div></div>
     <div data-anim="line" style="display:flex;flex-direction:column;gap:1.2cqh">
       <div class="t-cat accent">企业部署 AI 的真实困境</div>
       <h2 class="h-xl-zh" style="font-size:min(3.8cqw,7cqh)">为什么大多数 AI 项目，落地慢、成本高、责任不清？</h2>
@@ -1409,7 +1426,7 @@
 <!-- ============ 05 · 全栈自研 四位一体 ============ -->
 <section class="slide grey" data-animate="reveal" data-layout="S19">
   <div class="canvas-card">
-    <div class="chrome-min"><div class="l">全栈自研能力</div><div class="r">05 / 27</div></div>
+    <div class="chrome-min"><div class="l">全栈自研能力</div><div class="r">05 / 31</div></div>
     <div data-anim="line" style="display:flex;flex-direction:column;gap:1.2cqh">
       <div class="t-cat accent">四位一体 · 一个团队闭环交付</div>
       <h2 class="h-xl-zh" style="font-size:min(4.2cqw,7.6cqh)">从内核到体验，全部自研</h2>
@@ -1451,7 +1468,7 @@
 <!-- ============ 06 · 本地客户及本地伙伴基础 ============ -->
 <section class="slide" data-animate="reveal" data-layout="S15">
   <div class="canvas-card">
-    <div class="chrome-min"><div class="l">香港 · 本地客户与本地伙伴基础</div><div class="r">06 / 27</div></div>
+    <div class="chrome-min"><div class="l">香港 · 本地客户与本地伙伴基础</div><div class="r">06 / 31</div></div>
     <div data-anim="line" style="display:flex;flex-direction:column;gap:1.1cqh">
       <div class="t-cat accent">已扎根香港 · 客户、伙伴、服务网络齐备</div>
       <h2 class="h-xl-zh" style="font-size:min(3.8cqw,7cqh)">不是远道而来的供应商，是有根基的本地玩家</h2>
@@ -1487,7 +1504,7 @@
 <!-- ============ 07 · 我们的荣誉 ============ -->
 <section class="slide dark" data-animate="reveal" data-layout="S18">
   <div class="canvas-card">
-    <div class="chrome-min"><div class="l">我们的荣誉</div><div class="r">07 / 27</div></div>
+    <div class="chrome-min"><div class="l">我们的荣誉</div><div class="r">07 / 31</div></div>
     <div data-anim="line" style="display:flex;flex-direction:column;gap:1.2cqh">
       <div class="t-cat" style="color:var(--accent-bright)">权威背书 · 硬核实力</div>
       <h2 class="h-xl-zh" style="font-size:min(4.4cqw,8cqh);color:#fff">被行业与媒体共同认可</h2>
@@ -1516,7 +1533,7 @@
 <section class="slide accent" data-animate="statement" data-layout="S09">
   <div class="canvas-card">
     <canvas class="ascii-bg" aria-hidden="true"></canvas>
-    <div class="chrome-min"><div class="l">第二章 · 产品介绍</div><div class="r">08 / 27</div></div>
+    <div class="chrome-min"><div class="l">第二章 · 产品介绍</div><div class="r">08 / 31</div></div>
     <div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:2cqh">
       <div data-anim="line" class="num-mega" style="color:#fff;font-weight:200">02</div>
       <h2 data-anim style="font-family:var(--sans),var(--sans-zh);font-weight:200;font-size:min(7.4cqw,13cqh);line-height:1;letter-spacing:-.03em;color:#fff">产品介绍</h2>
@@ -1528,7 +1545,7 @@
 <!-- ============ 09 · 幻真软件能做什么 ============ -->
 <section class="slide" data-animate="matrix-fill" data-layout="S04">
   <div class="canvas-card">
-    <div class="chrome-min"><div class="l">幻真软件 · 核心功能</div><div class="r">09 / 27</div></div>
+    <div class="chrome-min"><div class="l">幻真软件 · 核心功能</div><div class="r">09 / 31</div></div>
     <div data-anim="line" style="display:flex;flex-direction:column;gap:1.1cqh">
       <div class="t-cat accent">软件是核心 · 硬件只是载体</div>
       <h2 class="h-xl-zh" style="font-size:min(3.6cqw,6.6cqh)">能听懂、会思考、能表达的 AI 大脑</h2>
@@ -1549,7 +1566,7 @@
 <!-- ============ 10 · 管理后台能管什么 ============ -->
 <section class="slide grey" data-animate="matrix-fill" data-layout="S04">
   <div class="canvas-card">
-    <div class="chrome-min"><div class="l">幻真软件 · CMS 管理后台</div><div class="r">10 / 27</div></div>
+    <div class="chrome-min"><div class="l">幻真软件 · CMS 管理后台</div><div class="r">10 / 31</div></div>
     <div data-anim="line" style="display:flex;flex-direction:column;gap:1.1cqh">
       <div class="t-cat accent">即配即用 · 不懂代码也能运营</div>
       <h2 class="h-xl-zh" style="font-size:min(3.6cqw,6.6cqh)">一个后台，管住设备、内容、形象与数据</h2>
@@ -1570,7 +1587,7 @@
 <!-- ============ 11 · 产品核心特质 ============ -->
 <section class="slide" data-animate="matrix-fill" data-layout="S19">
   <div class="canvas-card">
-    <div class="chrome-min"><div class="l">产品核心特质</div><div class="r">11 / 27</div></div>
+    <div class="chrome-min"><div class="l">产品核心特质</div><div class="r">11 / 31</div></div>
     <div data-anim="line" style="display:flex;flex-direction:column;gap:1.1cqh">
       <div class="t-cat accent">为什么客户选择幻真</div>
       <h2 class="h-xl-zh" style="font-size:min(3.6cqw,6.6cqh)">不止是一块屏，更是 AI 入口与数据引擎</h2>
@@ -1591,7 +1608,7 @@
 <!-- ============ 12 · 虚拟人形象库 · IP 定制 ============ -->
 <section class="slide grey" data-animate="reveal" data-layout="S16">
   <div class="canvas-card">
-    <div class="chrome-min"><div class="l">3D 虚拟人形象库 · IP 定制</div><div class="r">12 / 27</div></div>
+    <div class="chrome-min"><div class="l">3D 虚拟人形象库 · IP 定制</div><div class="r">12 / 31</div></div>
     <div data-anim="line" style="display:flex;flex-direction:column;gap:1.2cqh">
       <div class="t-cat accent">千人千面 · 按场景与品牌调性定制</div>
       <h2 class="h-xl-zh" style="font-size:min(4cqw,7.2cqh)">一套技术，长出无数个专属形象</h2>
@@ -1621,7 +1638,7 @@
 <!-- ============ 13 · 三款硬件形态 ============ -->
 <section class="slide" data-animate="reveal" data-layout="S15">
   <div class="canvas-card">
-    <div class="chrome-min" style="margin-bottom:var(--sp-6)"><div class="l">硬件形态 · 软件的三种载体</div><div class="r">13 / 27</div></div>
+    <div class="chrome-min" style="margin-bottom:var(--sp-6)"><div class="l">硬件形态 · 软件的三种载体</div><div class="r">13 / 31</div></div>
     <div data-anim="line" style="display:flex;align-items:baseline;gap:1.4cqw">
       <h2 class="h-xl-zh" style="font-size:min(3.4cqw,6.2cqh)">一套软件，三款硬件形态</h2>
       <span class="t-cat accent">按场景选形态 · 软件能力完全一致</span>
@@ -1663,11 +1680,59 @@
   </div>
 </section>
 
+<!-- ============ 13b · 线上载体 · 线上数字客服 ============ -->
+<section class="slide grey" data-animate="reveal" data-layout="S17">
+  <div class="canvas-card">
+    <div class="chrome-min"><div class="l">产品介绍 · 线上数字客服</div><div class="r">14 / 31</div></div>
+    <div data-anim="line" style="display:flex;flex-direction:column;gap:1.1cqh">
+      <div class="t-cat accent">同一套软件 · 线上线下全覆盖</div>
+      <h2 class="h-xl-zh" style="font-size:min(3.6cqw,6.6cqh)">软件能力，可移植到任意线上载体</h2>
+    </div>
+    <div data-anim style="display:flex;flex-direction:column;gap:1.8cqh;margin-top:2cqh">
+      <div class="lead" style="font-weight:300;max-width:94ch">幻真软件可无缝移植到 <strong style="font-weight:600">微信小程序、公众号、网页 / H5 与 APP</strong>，成为不受位置与硬件约束的在线数字客服 —— 与线下三款硬件 <strong style="font-weight:600">共享同一 Agent 内核与 CMS 数据后台</strong>。</div>
+      <div style="display:flex;flex-wrap:wrap;align-items:center;gap:.8cqw">
+        <span class="pill accent"><i data-lucide="message-circle"></i>微信小程序</span>
+        <span class="pill accent"><i data-lucide="megaphone"></i>公众号</span>
+        <span class="pill accent"><i data-lucide="globe"></i>网页 / H5</span>
+        <span class="pill accent"><i data-lucide="smartphone"></i>APP</span>
+        <span style="font-family:var(--sans);font-weight:300;font-size:min(1.6cqw,3cqh);color:var(--text-helper);margin:0 .3cqw">＋</span>
+        <span class="pill"><i data-lucide="server"></i>线下 幻真 Nano · Pro · Robo</span>
+      </div>
+    </div>
+    <div data-anim style="flex:1;display:grid;grid-template-columns:repeat(4,1fr);gap:1.6cqw;margin-top:auto;align-items:stretch">
+      <div class="card-fill" style="padding:2.6cqh 1.3cqw;display:flex;flex-direction:column;gap:1cqh">
+        <div class="t-meta">— 01</div>
+        <i data-lucide="combine" style="width:2.2cqw;height:2.2cqw;stroke-width:1.3;color:var(--accent)"></i>
+        <div class="t-h-prod">线上线下结合</div>
+        <div class="t-body-sm">同一套 Agent，线下迎客、线上随行，覆盖客户全旅程，体验一致不割裂。</div>
+      </div>
+      <div class="card-fill" style="padding:2.6cqh 1.3cqw;display:flex;flex-direction:column;gap:1cqh">
+        <div class="t-meta">— 02</div>
+        <i data-lucide="globe-2" style="width:2.2cqw;height:2.2cqw;stroke-width:1.3;color:var(--accent)"></i>
+        <div class="t-h-prod">不受位置与硬件约束</div>
+        <div class="t-body-sm">线上无需到店、无需硬件配备，随时随地、低成本规模化触达海量用户。</div>
+      </div>
+      <div class="card-fill" style="padding:2.6cqh 1.3cqw;display:flex;flex-direction:column;gap:1cqh">
+        <div class="t-meta">— 03</div>
+        <i data-lucide="database" style="width:2.2cqw;height:2.2cqw;stroke-width:1.3;color:var(--accent)"></i>
+        <div class="t-h-prod">沉淀更真实的数据</div>
+        <div class="t-body-sm">线上高频、长尾交互沉淀更海量、更真实的用户行为数据，统一汇入 CMS。</div>
+      </div>
+      <div class="card-accent" style="padding:2.6cqh 1.3cqw;display:flex;flex-direction:column;gap:1cqh">
+        <div class="t-meta" style="color:var(--accent-on)">— 04</div>
+        <i data-lucide="line-chart" style="width:2.2cqw;height:2.2cqw;stroke-width:1.3"></i>
+        <div class="t-h-prod" style="color:var(--accent-on)">全域分析与建议</div>
+        <div class="t-body-sm" style="color:rgba(255,255,255,.88)">管理者获得全方位用户行为分析，进而输出招商选品与运营优化建议。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ============ 14 · 章节 03 应用场景 ============ -->
 <section class="slide dark" data-animate="statement" data-layout="S09">
   <div class="canvas-card">
     <span class="cross-mat lg" aria-hidden="true" style="position:absolute;right:0;top:0;width:36cqw;height:50cqh;color:var(--accent-bright)"></span>
-    <div class="chrome-min"><div class="l">第三章 · 应用场景</div><div class="r">14 / 27</div></div>
+    <div class="chrome-min"><div class="l">第三章 · 应用场景</div><div class="r">15 / 31</div></div>
     <div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:2cqh">
       <div data-anim="line" class="num-mega" style="color:var(--accent-bright);font-weight:200">03</div>
       <h2 data-anim style="font-family:var(--sans),var(--sans-zh);font-weight:200;font-size:min(7.4cqw,13cqh);line-height:1;letter-spacing:-.03em;color:#fff">应用场景</h2>
@@ -1679,7 +1744,7 @@
 <!-- ============ 15 · 四大场景概览 ============ -->
 <section class="slide" data-animate="reveal" data-layout="S19">
   <div class="canvas-card">
-    <div class="chrome-min"><div class="l">四大落地场景</div><div class="r">15 / 27</div></div>
+    <div class="chrome-min"><div class="l">四大落地场景</div><div class="r">16 / 31</div></div>
     <div data-anim="line" style="display:flex;flex-direction:column;gap:1.2cqh">
       <div class="t-cat accent">同一套能力，适配不同实体场景</div>
       <h2 class="h-xl-zh" style="font-size:min(4.2cqw,7.6cqh)">从问询到消费，闭环每一个场景</h2>
@@ -1716,7 +1781,7 @@
 <!-- ============ 16 · 商业综合体 ① 核心洞察 ============ -->
 <section class="slide grey" data-animate="reveal" data-layout="S08">
   <div class="canvas-card">
-    <div class="chrome-min"><div class="l">商业综合体 ① 核心洞察</div><div class="r">16 / 27</div></div>
+    <div class="chrome-min"><div class="l">商业综合体 ① 核心洞察</div><div class="r">17 / 31</div></div>
     <div data-anim="line" style="display:flex;flex-direction:column;gap:1.1cqh">
       <div class="t-cat accent">我们如何理解商场这门生意</div>
       <h2 class="h-xl-zh" style="font-size:min(3.6cqw,6.6cqh)">商场从不缺客流，缺的是"读懂客流"的能力</h2>
@@ -1744,7 +1809,7 @@
 <!-- ============ 17 · 商业综合体 ② 核心功能 ============ -->
 <section class="slide" data-animate="matrix-fill" data-layout="S04">
   <div class="canvas-card">
-    <div class="chrome-min"><div class="l">商业综合体 ② 核心功能</div><div class="r">17 / 27</div></div>
+    <div class="chrome-min"><div class="l">商业综合体 ② 核心功能</div><div class="r">18 / 31</div></div>
     <div data-anim="line" style="display:flex;flex-direction:column;gap:1.1cqh">
       <div class="t-cat accent">3D 高精度渲染 · 大模型驱动 · 7×24h 全天候</div>
       <h2 class="h-xl-zh" style="font-size:min(3.6cqw,6.6cqh)">集感知、交互、服务于一体的商业闭环</h2>
@@ -1762,10 +1827,68 @@
   </div>
 </section>
 
+<!-- ============ 17b · 室内导航 · Mapxus 介绍 ============ -->
+<section class="slide" data-animate="grid-reveal" data-layout="S15">
+  <div class="canvas-card">
+    <div class="chrome-min"><div class="l">室内导航 · 技术伙伴 Mapxus</div><div class="r">19 / 31</div></div>
+    <div data-anim="line" style="display:flex;justify-content:space-between;align-items:flex-end;gap:3cqw">
+      <div style="display:flex;flex-direction:column;gap:1cqh">
+        <div class="t-cat accent">室内空间智能 · 联合香港本地专家</div>
+        <h2 class="h-xl-zh" style="font-size:min(3.4cqw,6.2cqh)">联合 Mapxus，室内空间智能开箱即用</h2>
+      </div>
+      <div style="display:flex;gap:2.2cqw;flex-shrink:0">
+        <div style="text-align:right"><div class="kpi-thin-sm" style="font-weight:300">7,500<span style="font-size:.3em;opacity:.6;vertical-align:.5em">+</span></div><div class="t-body-sm">全球服务场所</div></div>
+        <div style="text-align:right"><div class="kpi-thin-sm" style="font-weight:300;color:var(--accent)">3M<span style="font-size:.3em;opacity:.6;vertical-align:.5em">+</span></div><div class="t-body-sm">月活用户</div></div>
+      </div>
+    </div>
+    <div data-anim class="lead" style="font-weight:300;max-width:none;margin-top:1.4cqh">源自香港的室内地图与空间智能服务商，旗下 <strong style="font-weight:600">Mapxus Anywhere</strong> 平台采用 IMDF 国际标准、GIS 兼容；我们在一体机网页中通过其 <strong style="font-weight:600;color:var(--accent)">SDK 集成室内地图与导航能力</strong>，无需自建地图。</div>
+    <div class="sub-grid-3-2" style="margin-top:1.8cqh">
+      <div class="sub-card"><span class="nb-corner">01</span><i data-lucide="locate-fixed" class="lucide" style="color:var(--accent)"></i><div class="ttl">无硬件室内定位</div><div class="desc">Wi-Fi 指纹 + 传感器融合 + 视觉定位，AI 跨平台引擎；依托现有 Wi-Fi 即可，无需加装硬件。</div></div>
+      <div class="sub-card"><span class="nb-corner">02</span><i data-lucide="map" class="lucide" style="color:var(--accent)"></i><div class="ttl">室内地图引擎</div><div class="desc">IMDF 国标、GIS 兼容的多楼层室内高精地图，与户外地图、iOS 生态及 IoT 无缝衔接。</div></div>
+      <div class="sub-card"><span class="nb-corner">03</span><i data-lucide="route" class="lucide" style="color:var(--accent)"></i><div class="ttl">智能动态导航</div><div class="desc">空间 AI 流量与安全逻辑，规划高效步行路线，兼顾日常通行与应急疏散安全。</div></div>
+      <div class="sub-card"><span class="nb-corner">04</span><i data-lucide="database" class="lucide" style="color:var(--accent)"></i><div class="ttl">实时云 CMS</div><div class="desc">即时更新 POI 信息、调整店铺位置、上线临时活动横幅与提醒，内容随改随生效。</div></div>
+      <div class="sub-card"><span class="nb-corner">05</span><i data-lucide="bar-chart-3" class="lucide" style="color:var(--accent)"></i><div class="ttl">空间数据洞察</div><div class="desc">分析人们在室内如何移动、搜索与交互，为场所优化与运营决策提供依据。</div></div>
+      <div class="sub-card accent"><span class="nb-corner">06</span><i data-lucide="layout-grid" class="lucide"></i><div class="ttl">多端一图 · SDK</div><div class="desc">一张地图覆盖一体机、移动端与企业系统；提供低代码 UI SDK 与 Core SDK / API。</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 17c · 室内导航 · 室内地图功能 ============ -->
+<section class="slide grey" data-animate="reveal" data-layout="S08">
+  <div class="canvas-card">
+    <div class="chrome-min"><div class="l">室内导航 · 室内地图功能</div><div class="r">20 / 31</div></div>
+    <div data-anim="line" style="display:flex;flex-direction:column;gap:1.1cqh">
+      <div class="t-cat accent">室内地图 · 不只是看图，更能精准带路</div>
+      <h2 class="h-xl-zh" style="font-size:min(3.6cqw,6.6cqh)">一张室内地图，能做的远不止寻路</h2>
+    </div>
+    <div style="flex:1;display:grid;grid-template-columns:7fr 5fr;gap:3cqw;margin-top:2cqh;align-items:start">
+      <div data-anim style="display:grid;grid-template-columns:1fr 1fr;gap:1.5cqh 2cqw">
+        <div class="kv"><i data-lucide="layers"></i><div><div class="t-body-emp">多楼层高精地图</div><div class="t-body-sm">商场各楼层平面图清晰呈现</div></div></div>
+        <div class="kv"><i data-lucide="search"></i><div><div class="t-body-emp">POI 检索</div><div class="t-body-sm">店铺、美食、洗手间、出入口、电梯扶梯</div></div></div>
+        <div class="kv"><i data-lucide="route"></i><div><div class="t-body-emp">点对点路径规划</div><div class="t-body-sm">一键生成最优步行路线</div></div></div>
+        <div class="kv"><i data-lucide="locate-fixed"></i><div><div class="t-body-emp">实时室内定位</div><div class="t-body-sm">蓝点跟随，无需额外硬件</div></div></div>
+        <div class="kv"><i data-lucide="arrow-up-down"></i><div><div class="t-body-emp">多楼层换乘</div><div class="t-body-sm">跨层路径，电梯 / 扶梯指引</div></div></div>
+        <div class="kv"><i data-lucide="refresh-cw"></i><div><div class="t-body-emp">动态重规划</div><div class="t-body-sm">偏离路线自动纠偏</div></div></div>
+        <div class="kv"><i data-lucide="accessibility"></i><div><div class="t-body-emp">无障碍 / 安全路线</div><div class="t-body-sm">支持无障碍通行与应急疏散</div></div></div>
+        <div class="kv"><i data-lucide="megaphone"></i><div><div class="t-body-emp">实时内容叠加</div><div class="t-body-sm">活动横幅、临时关闭、新店上线</div></div></div>
+      </div>
+      <div data-anim class="img-ph r-4x3" style="align-self:start">
+        <i data-lucide="image"></i>
+        <div class="ph-t">图片占位</div>
+        <div class="ph-d">【室内地图 / 路径导航截图】<br>建议 4:3 / 9:16 · images/mapxus-map.png</div>
+      </div>
+    </div>
+    <div data-anim style="margin-top:auto;border-top:1px solid var(--border-subtle);padding-top:1.4cqh;display:flex;justify-content:space-between;align-items:baseline;gap:2cqw">
+      <div class="t-body-sm" style="max-width:64ch">一体机大屏展示地图并语音讲解；<strong style="font-weight:600">扫码即可在移动端接续</strong>查看 POI、室内定位与跟随导航。</div>
+      <div class="t-meta accent" style="white-space:nowrap">寻路热点数据回流 CMS</div>
+    </div>
+  </div>
+</section>
+
 <!-- ============ 18 · 商业综合体 ③ 数据驱动 CMS ============ -->
 <section class="slide dark" data-animate="reveal" data-layout="S15">
   <div class="canvas-card">
-    <div class="chrome-min"><div class="l">商业综合体 ③ 数据驱动管理</div><div class="r">18 / 27</div></div>
+    <div class="chrome-min"><div class="l">商业综合体 ③ 数据驱动管理</div><div class="r">21 / 31</div></div>
     <div data-anim="line" style="display:flex;flex-direction:column;gap:1.2cqh">
       <div class="t-cat" style="color:var(--accent-bright)">CMS 数据后台 · 我们真正的护城河</div>
       <h2 class="h-xl-zh" style="font-size:min(3.8cqw,7cqh)">每一次交互，都是一份可分析的数据资产</h2>
@@ -1798,7 +1921,7 @@
 <!-- ============ 19 · 中港城落地模式（网页调用）============ -->
 <section class="slide" data-animate="reveal" data-layout="S15">
   <div class="canvas-card">
-    <div class="chrome-min"><div class="l">旗舰案例 · 信和 · 中港城 落地模式</div><div class="r">19 / 27</div></div>
+    <div class="chrome-min"><div class="l">旗舰案例 · 信和 · 中港城 落地模式</div><div class="r">22 / 31</div></div>
     <div data-anim="line" style="display:flex;flex-direction:column;gap:1.2cqh">
       <div class="t-cat accent">虚拟人 = 商场所有数字内容的统一入口</div>
       <h2 class="h-xl-zh" style="font-size:min(3.6cqw,6.6cqh)">一句话，即可调出对应网页并讲解</h2>
@@ -1835,7 +1958,7 @@
 <!-- ============ 20 · 中港城成效 + 信和复制 ============ -->
 <section class="slide grey" data-animate="reveal" data-layout="S11">
   <div class="canvas-card">
-    <div class="chrome-min"><div class="l">信和 · 从中港城到多商场复制</div><div class="r">20 / 27</div></div>
+    <div class="chrome-min"><div class="l">信和 · 从中港城到多商场复制</div><div class="r">23 / 31</div></div>
     <div data-anim="line" style="display:flex;flex-direction:column;gap:1.2cqh">
       <div class="t-cat accent">单点验证成功 · 标准化复制</div>
       <h2 class="h-xl-zh" style="font-size:min(3.8cqw,7cqh)">中港城跑通，信和旗下持续扩点</h2>
@@ -1889,7 +2012,7 @@
 <!-- ============ 21 · 试点方案 ============ -->
 <section class="slide" data-animate="reveal" data-layout="S05">
   <div class="canvas-card">
-    <div class="chrome-min"><div class="l">低门槛试点方案</div><div class="r">21 / 27</div></div>
+    <div class="chrome-min"><div class="l">低门槛试点方案</div><div class="r">24 / 31</div></div>
     <div data-anim="line" style="display:flex;flex-direction:column;gap:1.2cqh">
       <div class="t-cat accent">用数据说话，再谈长期合作</div>
       <h2 class="h-xl-zh" style="font-size:min(4cqw,7.2cqh)">先试用，看到价值，再深入合作</h2>
@@ -1919,7 +2042,7 @@
 <!-- ============ 22 · 其他场景 ============ -->
 <section class="slide grey" data-animate="reveal" data-layout="S13">
   <div class="canvas-card">
-    <div class="chrome-min"><div class="l">更多场景 · 公共服务 / 文旅 / 展厅</div><div class="r">22 / 27</div></div>
+    <div class="chrome-min"><div class="l">更多场景 · 公共服务 / 文旅 / 展厅</div><div class="r">25 / 31</div></div>
     <div data-anim="line" style="display:flex;flex-direction:column;gap:1.2cqh">
       <div class="t-cat accent">同一套能力，跨场景复用</div>
       <h2 class="h-xl-zh" style="font-size:min(4cqw,7.2cqh)">从商场延伸到更广阔的实体服务场景</h2>
@@ -1947,11 +2070,48 @@
   </div>
 </section>
 
+<!-- ============ 22b · 其他场景 · 落地案例 ============ -->
+<section class="slide" data-animate="reveal" data-layout="S15">
+  <div class="canvas-card">
+    <div class="chrome-min" style="margin-bottom:var(--sp-6)"><div class="l">更多场景 · 落地案例</div><div class="r">26 / 31</div></div>
+    <div data-anim="line" style="display:flex;align-items:baseline;gap:1.4cqw">
+      <h2 class="h-xl-zh" style="font-size:min(3.4cqw,6.2cqh)">三大场景，已有标杆落地</h2>
+      <span class="t-cat accent">公共服务 · 文旅 · 展厅</span>
+    </div>
+    <div data-anim style="flex:1;display:grid;grid-template-columns:repeat(3,1fr);gap:2cqw;margin-top:1.8cqh;align-items:start">
+      <div style="display:grid;grid-template-rows:auto auto;gap:1.2cqh;height:100%">
+        <div style="display:flex;justify-content:center"><div class="img-ph r-9x16" style="width:auto;height:47cqh"><i data-lucide="image"></i><div class="ph-t">9:16 实拍</div><div class="ph-d">宝鸡市人民医院<br>images/case-public.jpg</div></div></div>
+        <div>
+          <div class="t-meta accent">公共服务 · 智慧医疗</div>
+          <div class="t-h-prod" style="margin:.4cqh 0 .8cqh">宝鸡市人民医院 · 智能导诊员</div>
+          <div class="t-body-sm">科室查询、挂号缴费引导、医保解答，填补夜间与高峰的导诊人力缺口，问题解决 &lt;1 分钟。</div>
+        </div>
+      </div>
+      <div style="display:grid;grid-template-rows:auto auto;gap:1.2cqh;height:100%">
+        <div style="display:flex;justify-content:center"><div class="img-ph r-9x16" style="width:auto;height:47cqh"><i data-lucide="image"></i><div class="ph-t">9:16 实拍</div><div class="ph-d">北京颐和园<br>images/case-tourism.jpg</div></div></div>
+        <div>
+          <div class="t-meta accent">文旅 · 景区导览</div>
+          <div class="t-h-prod" style="margin:.4cqh 0 .8cqh">北京颐和园 · AI 文旅一体机</div>
+          <div class="t-body-sm">多模态秒查导航、RAG 增强讲解，千人千面深度解读历史文化，并实时沉淀游客咨询数据。</div>
+        </div>
+      </div>
+      <div style="display:grid;grid-template-rows:auto auto;gap:1.2cqh;height:100%">
+        <div style="display:flex;justify-content:center"><div class="img-ph r-9x16" style="width:auto;height:47cqh"><i data-lucide="image"></i><div class="ph-t">9:16 实拍</div><div class="ph-d">广州百度飞桨展厅<br>images/case-exhibition.jpg</div></div></div>
+        <div>
+          <div class="t-meta accent">展厅 · 幻真 Robo</div>
+          <div class="t-h-prod" style="margin:.4cqh 0 .8cqh">广州百度飞桨展厅 · 移动讲解</div>
+          <div class="t-body-sm">多路线自动巡航、主动迎宾、全程陪同讲解，结合大模型即时答疑，打造沉浸式科技展厅。</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ============ 23 · 章节 04 竞争优势 ============ -->
 <section class="slide accent" data-animate="statement" data-layout="S09">
   <div class="canvas-card">
     <canvas class="ascii-bg" aria-hidden="true"></canvas>
-    <div class="chrome-min"><div class="l">第四章 · 竞争优势</div><div class="r">23 / 27</div></div>
+    <div class="chrome-min"><div class="l">第四章 · 竞争优势</div><div class="r">27 / 31</div></div>
     <div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:2cqh">
       <div data-anim="line" class="num-mega" style="color:#fff;font-weight:200">04</div>
       <h2 data-anim style="font-family:var(--sans),var(--sans-zh);font-weight:200;font-size:min(7.4cqw,13cqh);line-height:1;letter-spacing:-.03em;color:#fff">竞争优势</h2>
@@ -1963,7 +2123,7 @@
 <!-- ============ 24 · 核心技术 ============ -->
 <section class="slide" data-animate="reveal" data-layout="S13">
   <div class="canvas-card">
-    <div class="chrome-min" style="margin-bottom:var(--sp-6)"><div class="l">核心技术</div><div class="r">24 / 27</div></div>
+    <div class="chrome-min" style="margin-bottom:var(--sp-6)"><div class="l">核心技术</div><div class="r">28 / 31</div></div>
     <div data-anim="line" style="display:flex;align-items:baseline;gap:1.4cqw">
       <h2 class="h-xl-zh" style="font-size:min(3.4cqw,6.2cqh)">主动交互 · 精准交互 · 智能问询</h2>
       <span class="t-cat accent">基于"感知—决策—表现"全栈自研</span>
@@ -2012,7 +2172,7 @@
 <!-- ============ 25 · 行业落地 案例墙 ============ -->
 <section class="slide dark" data-animate="reveal" data-layout="S15">
   <div class="canvas-card">
-    <div class="chrome-min"><div class="l">行业落地</div><div class="r">25 / 27</div></div>
+    <div class="chrome-min"><div class="l">行业落地</div><div class="r">29 / 31</div></div>
     <div data-anim="line" style="display:flex;justify-content:space-between;align-items:flex-end;gap:3cqw">
       <div style="display:flex;flex-direction:column;gap:1.2cqh">
         <div class="t-cat" style="color:var(--accent-bright)">深度嵌入文旅、商业等实体场景</div>
@@ -2047,7 +2207,7 @@
 <!-- ============ 26 · 售后保障 ============ -->
 <section class="slide" data-animate="reveal" data-layout="S19">
   <div class="canvas-card">
-    <div class="chrome-min"><div class="l">售后跟踪与保障</div><div class="r">26 / 27</div></div>
+    <div class="chrome-min"><div class="l">售后跟踪与保障</div><div class="r">30 / 31</div></div>
     <div data-anim="line" style="display:flex;flex-direction:column;gap:1.2cqh">
       <div style="width:80px;height:3px;background:var(--accent)"></div>
       <h2 class="h-xl-zh" style="font-size:min(4cqw,7.2cqh);margin-top:1.4cqh">交付之后，我们一直都在</h2>
@@ -2088,7 +2248,7 @@
       <div class="half b-accent" style="padding:5.6cqh 3.6cqw 4.4cqh;justify-content:space-between;position:relative;overflow:hidden">
         <canvas class="ascii-bg" aria-hidden="true"></canvas>
         <div class="chrome-min" style="margin-bottom:0;position:relative;z-index:1">
-          <div class="l">27 / 27</div>
+          <div class="l">31 / 31</div>
           <div class="r">感谢观看</div>
         </div>
         <div data-anim="manifesto" style="display:flex;flex-direction:column;gap:2cqh;position:relative;z-index:1">
@@ -2102,19 +2262,17 @@
         </div>
       </div>
       <div class="half" style="padding:5.6cqh 3.6cqw 4.4cqh;justify-content:space-between">
-        <div class="chrome-min"><div class="l">合作洽询</div><div class="r">联系我们</div></div>
-        <div data-anim="rules" style="display:flex;flex-direction:column;gap:0">
-          <div style="display:grid;grid-template-columns:auto 1fr;gap:2cqw;align-items:start;padding:2.6cqh 0;border-top:1px solid var(--border-subtle)">
-            <i data-lucide="phone" style="width:1.8cqw;height:1.8cqw;stroke-width:1.4;color:var(--text-primary)"></i>
-            <div><h3 class="t-h-prod">电话 / Phone</h3><p class="t-body-sm" style="margin-top:.4cqh">【请填写联系电话】</p></div>
+        <div class="chrome-min"><div class="l">合作洽询 · GET IN TOUCH</div><div class="r">联系我们</div></div>
+        <div data-anim="rules" style="display:flex;flex-direction:column;gap:3cqh">
+          <div>
+            <div class="t-cat accent" style="margin-bottom:1.2cqh">期待与您合作</div>
+            <h3 style="font-family:var(--sans),var(--sans-zh);font-weight:200;font-size:min(3.4cqw,6cqh);line-height:1.06;letter-spacing:-.025em;color:var(--text-primary)">一台幻真 Nano，<br>开启长期合作</h3>
           </div>
-          <div style="display:grid;grid-template-columns:auto 1fr;gap:2cqw;align-items:start;padding:2.6cqh 0;border-top:1px solid var(--border-subtle)">
-            <i data-lucide="mail" style="width:1.8cqw;height:1.8cqw;stroke-width:1.4;color:var(--text-primary)"></i>
-            <div><h3 class="t-h-prod">邮箱 / Email</h3><p class="t-body-sm" style="margin-top:.4cqh">【请填写商务邮箱】</p></div>
-          </div>
-          <div style="display:grid;grid-template-columns:auto 1fr;gap:2cqw;align-items:start;padding:2.6cqh 0;border-top:1px solid var(--border-subtle);border-bottom:2px solid var(--accent)">
-            <i data-lucide="globe" style="width:1.8cqw;height:1.8cqw;stroke-width:1.4;color:var(--accent)"></i>
-            <div><h3 class="t-h-prod" style="color:var(--accent)">官网 / Website</h3><p class="t-body-sm" style="margin-top:.4cqh">【请填写官网 / 公众号】</p></div>
+          <div class="ct-list">
+            <div class="ct-row"><div class="ct-ico"><i data-lucide="phone"></i></div><div><div class="lbl">电话 / Phone</div><div class="val">【请填写联系电话】</div></div></div>
+            <div class="ct-row"><div class="ct-ico"><i data-lucide="mail"></i></div><div><div class="lbl">邮箱 / Email</div><div class="val">【请填写商务邮箱】</div></div></div>
+            <div class="ct-row accent"><div class="ct-ico"><i data-lucide="message-circle"></i></div><div><div class="lbl">微信 / WeChat</div><div class="val">【请填写微信号 / 企业微信】</div></div></div>
+            <div class="ct-row"><div class="ct-ico"><i data-lucide="globe"></i></div><div><div class="lbl">官网 / Website</div><div class="val">【请填写官网 / 公众号】</div></div></div>
           </div>
         </div>
         <div class="t-meta" style="color:var(--text-helper);text-align:right">→ 完 · END</div>

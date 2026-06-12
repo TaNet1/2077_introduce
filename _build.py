@@ -65,6 +65,23 @@ EXTRA_CSS = r"""
   /* 数据飞轮小格 */
   .fly{display:flex;flex-direction:column;gap:.3vh}
 
+  /* 载体药丸标签（线上/线下载体）*/
+  .pill{display:inline-flex;align-items:center;gap:.45em;border:1px solid var(--border-strong);padding:.5em .8em;font-family:var(--sans),var(--sans-zh);font-size:max(13px,.86vw);font-weight:500;color:var(--text-primary);line-height:1;white-space:nowrap}
+  .pill i,.pill .lucide{width:1.1em;height:1.1em;stroke-width:1.6}
+  .pill.accent{border-color:var(--accent);color:var(--accent)}
+  .slide.dark .pill{border-color:rgba(255,255,255,.4);color:#fff}
+
+  /* 封底联系方式行 */
+  .ct-list{display:flex;flex-direction:column;gap:0}
+  .ct-row{display:grid;grid-template-columns:auto 1fr;gap:1.4vw;align-items:center;padding:1.7vh 0;border-top:1px solid var(--border-subtle)}
+  .ct-row:last-child{border-bottom:1px solid var(--border-subtle)}
+  .ct-ico{width:max(42px,2.8vw);height:max(42px,2.8vw);display:flex;align-items:center;justify-content:center;background:rgba(0,47,167,.07);color:var(--accent);flex-shrink:0}
+  .ct-ico i,.ct-ico .lucide{width:46%;height:46%;stroke-width:1.6}
+  .ct-row .lbl{font-family:var(--mono);font-size:max(12px,.74vw);letter-spacing:.16em;text-transform:uppercase;color:var(--text-helper)}
+  .ct-row .val{font-family:var(--sans),var(--sans-zh);font-weight:600;font-size:max(16px,1.05vw);color:var(--text-primary);margin-top:.3vh;letter-spacing:-.01em}
+  .ct-row.accent .ct-ico{background:var(--accent);color:var(--accent-on)}
+  .ct-row.accent .val{color:var(--accent)}
+
   /* 紧凑能力卡（8 格网格用）*/
   .cap-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(2,1fr);gap:1.4vh 1.2vw;flex:1;min-height:0;margin-top:2.4vh}
   .cap-card{background:#f5f5f4;padding:1.7vh 1.1vw;display:flex;flex-direction:column;gap:.6vh;min-height:0;position:relative}
@@ -86,8 +103,8 @@ tpl = tpl.replace("[必填] 替换为 PPT 标题 · Deck Title", "幻影未来 �
 # 为每页注入 data-layout（按顺序映射到登记版式 Sxx）+ 自动页码
 import re
 LAYOUTS = ["SWISS-COVER-ASCII","S09","S03","S08","S19","S15","S18","S09","S04",
-           "S04","S19","S16","S15","S09","S19","S08","S04","S15","S15","S11",
-           "S05","S13","S09","S13","S15","S19","SWISS-CLOSING-ASCII"]
+           "S04","S19","S16","S15","S17","S09","S19","S08","S04","S15","S08",
+           "S15","S15","S11","S05","S13","S15","S09","S13","S15","S19","SWISS-CLOSING-ASCII"]
 
 # 把旧的硬编码页码 "NN / 29" 统一替换为占位符，交给自动编号
 slides = re.sub(r'\d{1,2} / 29', '{P} / {T}', slides)
